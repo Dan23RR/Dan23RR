@@ -1,26 +1,19 @@
-## Daniel Culotta
+Daniel Culotta
+Independent researcher and builder. I work on AI you can verify, not just trust. Based in Italy.
 
-Independent researcher · AI safety · based in Italy
+Most AI asks you to take its output on faith. I build the opposite: systems that check what a model produces and give you evidence you can re-run. The same idea runs through everything I work on.
 
-I work on the algebraic limits of LLM-compiled symbolic reasoning and on scaling laws for external substrate verifiers. Two papers shipped in April 2026:
+Projects
+AionNexus. Software for industrial predictive maintenance. The part that matters is the layer on top: it tells you how much to trust each prediction, instead of handing over a number with no caveats.
 
-- **[Paper 1 — Structural Separation Theorems for Finite-Group Representations](https://doi.org/10.5281/zenodo.19642604)** — a universal impossibility result for additive representations of finite groups, plus constructive torus / Peter-Weyl embeddings and a capacity bound K(N, ε) ≥ (π/ε)^N validated for N = 2..5.
-- **Paper 2 — Calibration Windows of Toroidal HRR Substrates** — a three-regime scaling map, the margin formula m(K) ≈ 1 − C(V)√(KV/D), an operational design rule D*, an LLM-substrate crossover L*(K,V,D), and a controlled RLVR-vs-SFT null result at 0.5B parameter scale. (arXiv preprint pending endorsement.)
+NormaAI. A tool that helps companies keep up with EU AI and compliance rules, turning dense regulation into clear checks a team can act on. Currently in development.
 
-### Current focus
+A verification layer for AI outputs. A small, independent checker that tests a model's answer and signs a result anyone can reproduce. First used for smart-contract security, with an open-source release coming soon.
 
-- Resolving SGD learnability of cyclic-group representations (Paper 2 OP1).
-- Empirical test of the L* ∈ [3, 7]B crossover prediction.
-- A third paper on hybrid architectures — when to route to the substrate verifier vs let the LLM self-check, using m(K) as the operational criterion.
+Research
+I publish research too. The 2026 papers look at the limits of what these models can actually represent, and at when an outside check beats letting a model grade itself. I write down what I expect before I test it, and I retract when it doesn't hold. Negative results get published.
 
-### Approach
+Reach out
+Email: daniel.culotta@gmail.com LinkedIn: https://www.linkedin.com/in/daniel-culotta-ml/
 
-Explicit hypothesis pre-registration, numerical validation, and retraction discipline when signals do not replicate. The earlier AGI-embryo framing of this research program was retracted after five separate intrinsic-fitness-signal failures in a pre-registered test sequence.
-
-### Reach out
-
-- Email: `daniel.culotta@gmail.com`
-- LinkedIn: [daniel-culotta-ml](https://www.linkedin.com/in/daniel-culotta-ml/)
-- Zenodo: [Paper 1 DOI 10.5281/zenodo.19642604](https://doi.org/10.5281/zenodo.19642604)
-
-Open to collaboration, technical discussion, and reviewer feedback on either preprint.
+Open to collaboration, and to anyone who wants to try to break any of it.
